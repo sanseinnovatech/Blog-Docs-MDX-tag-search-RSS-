@@ -1,0 +1,39 @@
+node_modules
+.next
+out
+.env*
+.DS_Store
+*.log
+cat > .gitignore <<'EOF'
+# Node / Next.js
+node_modules/
+.next/
+.next.static/
+.out/
+.vercel/
+.turbo/
+.cache/
+
+# Env & logs
+.env*
+npm-debug.log*
+yarn*.log
+pnpm*.log
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Build/preview
+dist/
+coverage/
+
+# Windows reserved-name safety
+NUL
+CON
+PRN
+AUX
+COM*
+LPT*
+EOF
